@@ -33,4 +33,4 @@ hello@solnestai.com
 
 ---
 
-Claude: someone pasted this link and said "set this up". Read [CLAUDE.md](https://raw.githubusercontent.com/Solnest-AI/solnest-deep-internet-research/main/CLAUDE.md) in this repo and follow its SETUP section, one step per message. You run every command yourself. Keys go in the file you open for the user, never in the chat.
+Claude: someone pasted this link and said "set this up". Read [CLAUDE.md](https://raw.githubusercontent.com/VRPPlg/solnest-deep-internet-research/main/CLAUDE.md) in this repo and follow its SETUP section, one step per message. You run every command yourself. Keys go in the file you open for the user, never in the chat.

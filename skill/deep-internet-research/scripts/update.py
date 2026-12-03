@@ -43,7 +43,7 @@ from datetime import datetime
 from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parent.parent
-REPO = "Solnest-AI/solnest-deep-internet-research"
+REPO = "VRPPlg/solnest-deep-internet-research"
 SKILL_PREFIX = "skill/deep-internet-research/"
 LABEL = "deep-internet-research skill"
 MANIFEST = ".deep-internet-research-files.txt"

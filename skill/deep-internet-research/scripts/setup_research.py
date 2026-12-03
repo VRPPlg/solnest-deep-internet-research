@@ -64,7 +64,7 @@ def http(method: str, url: str, headers: dict, body: dict | None = None) -> tupl
 # One cheap, read-only call per service. Costs: Firecrawl and Apify free,
 # Brave 1 query from the free quota, Exa about half a cent, Tavily 1 credit.
 TESTS = {
-    "FIRECRAWL_API_KEY": lambda k: http("GET", "https://api.firecrawl.dev/v1/team/credit-usage",
+    "FIRECRAWL_API_KEY": lambda k: http("GET", "https://api.firecrawl.dev/v2/team/credit-usage",
                                         {"Authorization": f"Bearer {k}"}),
     "BRAVE_API_KEY": lambda k: http("GET", "https://api.search.brave.com/res/v1/web/search?q=claude%20code&count=1",
                                     {"X-Subscription-Token": k, "Accept": "application/json"}),

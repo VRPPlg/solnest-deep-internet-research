@@ -42,7 +42,7 @@ Tell the user in one line: "Installing the deep research skill. About a minute, 
 - You are reading this from the GitHub page (no local copy of this repo):
 
   ```bash
-  bash -o pipefail -c "curl -fsSL https://raw.githubusercontent.com/Solnest-AI/solnest-deep-internet-research/main/install.sh | bash"
+  bash -o pipefail -c "curl -fsSL https://raw.githubusercontent.com/VRPPlg/solnest-deep-internet-research/main/install.sh | bash"
   ```
 
 - You already have this repo as a folder on this computer: `bash "<this folder>/install.sh"`

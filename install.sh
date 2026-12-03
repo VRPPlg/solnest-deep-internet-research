@@ -4,7 +4,7 @@
 # it keeps your keys file (.env).
 #
 # Run it from Claude Code's Bash tool, or any terminal:
-#   bash -o pipefail -c "curl -fsSL https://raw.githubusercontent.com/Solnest-AI/solnest-deep-internet-research/main/install.sh | bash"
+#   bash -o pipefail -c "curl -fsSL https://raw.githubusercontent.com/VRPPlg/solnest-deep-internet-research/main/install.sh | bash"
 # or, from a copy of the repo:  bash install.sh
 #
 # What it does: copies the skill into ~/.claude/skills/deep-internet-research, finds a
@@ -13,7 +13,7 @@
 # none, and starts the two scripts once to prove they run. It never reads or prints a key.
 set -u
 
-REPO="Solnest-AI/solnest-deep-internet-research"
+REPO="VRPPlg/solnest-deep-internet-research"
 BRANCH="${DEEP_RESEARCH_BRANCH:-main}"                 # override to test a branch
 ARCHIVE="${DEEP_RESEARCH_ARCHIVE_URL:-https://github.com/$REPO/archive/refs/heads/$BRANCH.tar.gz}"   # override for offline tests
 NAME="deep-internet-research"
